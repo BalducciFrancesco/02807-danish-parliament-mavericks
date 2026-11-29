@@ -56,7 +56,7 @@ noswitch_label = modal_label[noswitch_actors]
 def save_csv(series, filename):
     res = pd.DataFrame({'actor': series.index, 'party_label': series.values})
     res['ufg_flag'] = res['party_label'].apply(lambda x: 1 if any(k in str(x) for k in ufg_keywords) else 0)
-    res.to_csv(f'outputs/{filename}.csv', index=False)
+    res.to_csv(f'evaluation/ground-truth/{filename}.csv', index=False)
     print(f"{filename}: {len(res)} rows")
     print(f"Class distribution:\n{res['party_label'].value_counts()}\n")
 
