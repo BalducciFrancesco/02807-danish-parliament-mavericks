@@ -1,69 +1,75 @@
+"""Build one ground-truth party label per MP for Task 5.
+
+Run from the repo root:  python evaluation/build_labels.py
+
+No filtering happens here. Every filter (>= 100 seated sessions, unanimous
+sessions removed) is applied once, in data/retrieve.ipynb, so all methods and
+the evaluation use exactly the same votes.csv. This script only turns the
+time-varying `party` column into one label per MP.
+
+Rules
+-----
+* Rows with a missing party (NaN: no membership covers that date) are ignored
+  when choosing the label; they are not dropped from votes.csv.
+* modal    : the party the MP held for the most votes (main ground truth).
+* first    : the party at the MP's first vote (sensitivity check).
+* noswitch : modal, restricted to MPs who never changed party (sensitivity check).
+* gov_bloc : modal label with Socialdemokratiet, Venstre and Moderaterne merged
+             into one "S+V+M" label (the SVM government sat for the whole period).
+* bloc3    : Government (S, V, M) / Left opposition (SF, EL, ALT, RV) /
+             Right opposition (DD, DF, KF, LA); other labels unchanged.
+* ufg_flag : 1 for "Uden for folketingsgrupperne" (independents). Each
+             independent keeps their own label, i.e. is a singleton class.
+"""
+from pathlib import Path
+
 import pandas as pd
-import numpy as np
 
-# Load data
-df = pd.read_csv('data/votes.csv')
-df['date'] = pd.to_datetime(df['date'])
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "evaluation" / "ground-truth"
+OUT.mkdir(parents=True, exist_ok=True)
 
-# 1. Clean data: Handle missing parties
-# Fill party from same actor by earliest known date
-df = df.sort_values(['actor', 'date'])
-df['party'] = df.groupby('actor')['party'].ffill().bfill()
+GOV = {"Socialdemokratiet", "Venstre, Danmarks Liberale Parti", "Moderaterne"}
+UFG = "Uden for folketingsgrupperne"
+# Three blocs of the 2022-25 Folketing: the SVM government, the left/centre-left
+# opposition and the right opposition. Parties not listed (independents, North
+# Atlantic seats) keep their own label.
+BLOC3 = {
+    "Socialdemokratiet": "Government", "Venstre, Danmarks Liberale Parti": "Government",
+    "Moderaterne": "Government",
+    "Socialistisk Folkeparti": "Left opposition", "Enhedslisten": "Left opposition",
+    "Alternativet": "Left opposition", "Radikale Venstre": "Left opposition",
+    "Danmarksdemokraterne – Inger Støjberg": "Right opposition", "Dansk Folkeparti": "Right opposition",
+    "Det Konservative Folkeparti": "Right opposition", "Liberal Alliance": "Right opposition",
+}
 
-# 2. Filter: drop actor 20976
-df = df[df['actor'] != 20976]
+df = pd.read_csv(ROOT / "data" / "votes.csv", parse_dates=["date"])
+lab = df.dropna(subset=["party"]).sort_values(["date", "session"])
 
-# 3. Filtering logic
-# A MP registered for <50% of sessions
-# Total unique sessions
-all_sessions = df['session'].unique()
-n_total_sessions = len(all_sessions)
-actor_sessions = df.groupby('actor')['session'].nunique()
-registered_actors = actor_sessions[actor_sessions >= (0.5 * n_total_sessions)].index
-df = df[df['actor'].isin(registered_actors)]
+modal = lab.groupby("actor")["party"].agg(lambda s: s.value_counts().index[0])
+first = lab.groupby("actor")["party"].first()
+n_parties = lab.groupby("actor")["party"].nunique()
+noswitch = modal[n_parties[n_parties == 1].index]
 
-# B Drop MPs present (vote in {1,2,4}) for <50% of sessions during their own tenure
-# Recalculate after first filter
-actor_sessions = df.groupby('actor')['session'].nunique()
+missing = set(df["actor"]) - set(modal.index)
+if missing:
+    raise ValueError(f"MPs with no party on any vote: {sorted(missing)}")
 
-# Number of sessions they were present (vote in {1,2,4})
-present_votes = df[df['vote'].isin([1, 2, 4])]
-actor_present_sessions = present_votes.groupby('actor')['session'].nunique()
 
-# Filter: present for >= 50% of sessions they attended
-valid_actors = actor_present_sessions[actor_present_sessions >= (0.5 * actor_sessions)].index
-df = df[df['actor'].isin(valid_actors)]
+def save(series, name):
+    out = pd.DataFrame({"actor": series.index, "party_label": series.values}).sort_values("actor")
+    out["ufg_flag"] = out["party_label"].str.startswith(UFG).astype(int)
+    out["gov_bloc"] = out["party_label"].where(~out["party_label"].isin(GOV), "S+V+M")
+    out["bloc3"] = out["party_label"].map(BLOC3).fillna(out["party_label"])
+    out.to_csv(OUT / f"ground_truth_{name}.csv", index=False)
+    print(f"{name:9s}: {len(out)} MPs, {out['party_label'].nunique()} classes, "
+          f"{(out['party_label'].value_counts() == 1).sum()} singletons")
 
-print(f"Retained {df['actor'].nunique()} MPs.")
 
-# 4. Prepare labels
-# Define UFG flag
-ufg_keywords = ['Uden for folketingsgrupperne']
-df['ufg_flag'] = df['party'].apply(lambda x: 1 if any(k in str(x) for k in ufg_keywords) else 0)
-
-# Create label sets
-# A: first
-first_label = df.sort_values('date').groupby('actor')['party'].first()
-# B: modal
-modal_label = df.groupby('actor')['party'].apply(lambda x: x.mode()[0])
-
-# C: noswitch
-switched = df.groupby('actor')['party'].nunique() > 1
-noswitch_actors = switched[~switched].index
-noswitch_label = modal_label[noswitch_actors]
-
-# Helper to save
-def save_csv(series, filename):
-    res = pd.DataFrame({'actor': series.index, 'party_label': series.values})
-    res['ufg_flag'] = res['party_label'].apply(lambda x: 1 if any(k in str(x) for k in ufg_keywords) else 0)
-    res.to_csv(f'evaluation/ground-truth/{filename}.csv', index=False)
-    print(f"{filename}: {len(res)} rows")
-    print(f"Class distribution:\n{res['party_label'].value_counts()}\n")
-
-save_csv(first_label, 'ground_truth_first')
-save_csv(modal_label, 'ground_truth_modal')
-save_csv(noswitch_label, 'ground_truth_noswitch')
-
-# Report diffs
-diffs = (first_label != modal_label).sum()
-print(f"Labels differing between first and modal: {diffs}")
+print(f"votes.csv: {df['actor'].nunique()} MPs, {df['session'].nunique()} sessions, "
+      f"{df['party'].isna().sum()} rows without party (ignored for labels)")
+save(modal, "modal")
+save(first, "first")
+save(noswitch, "noswitch")
+print(f"MPs who changed party: {(n_parties > 1).sum()}; "
+      f"first != modal for {(first != modal).sum()} MPs")
