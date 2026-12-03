@@ -1,0 +1,192 @@
+actor,party,other_party,own_agreement,other_agreement,n_shared_votes,maverick_score,classification
+201,Socialdemokratiet,Moderaterne,0.9986666666666667,1.0,750,0.0013333333333332975,Positive
+12,Socialdemokratiet,Moderaterne,1.0,1.0,153,0.0,Zero
+15787,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,762,0.0,Zero
+18716,Socialdemokratiet,Moderaterne,1.0,1.0,668,0.0,Zero
+18715,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,784,0.0,Zero
+18714,Socialdemokratiet,Moderaterne,1.0,1.0,190,0.0,Zero
+18701,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,574,0.0,Zero
+18699,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,696,0.0,Zero
+18696,"Venstre, Danmarks Liberale Parti",Moderaterne,1.0,1.0,690,0.0,Zero
+18695,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,749,0.0,Zero
+17629,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,259,0.0,Zero
+16503,Socialdemokratiet,Moderaterne,0.99880810488677,0.99880810488677,839,0.0,Zero
+16351,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,955,0.0,Zero
+16180,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,730,0.0,Zero
+15776,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,629,0.0,Zero
+257,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,750,0.0,Zero
+15770,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,678,0.0,Zero
+15762,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",0.9981684981684982,0.9981684981684982,546,0.0,Zero
+15760,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,639,0.0,Zero
+1845,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.9985754985754985,0.9985754985754985,702,0.0,Zero
+286,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,831,0.0,Zero
+278,Socialdemokratiet,Moderaterne,1.0,1.0,489,0.0,Zero
+273,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",0.9989010989010989,0.9989010989010989,910,0.0,Zero
+266,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,783,0.0,Zero
+265,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.9954954954954955,0.9954954954954955,222,0.0,Zero
+264,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,569,0.0,Zero
+18717,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,798,0.0,Zero
+18718,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,904,0.0,Zero
+18719,Socialdemokratiet,Moderaterne,1.0,1.0,723,0.0,Zero
+18720,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,848,0.0,Zero
+21143,Socialdemokratiet,Moderaterne,1.0,1.0,134,0.0,Zero
+21083,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,311,0.0,Zero
+21044,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,311,0.0,Zero
+20930,Socialdemokratiet,Moderaterne,1.0,1.0,318,0.0,Zero
+20841,Moderaterne,Socialdemokratiet,0.9927007299270073,0.9927007299270073,137,0.0,Zero
+20781,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,732,0.0,Zero
+20580,Moderaterne,Socialdemokratiet,1.0,1.0,178,0.0,Zero
+20415,Moderaterne,Socialdemokratiet,0.9988479262672811,0.9988479262672811,868,0.0,Zero
+20384,Moderaterne,Socialdemokratiet,0.9962121212121212,0.9962121212121212,528,0.0,Zero
+20382,Moderaterne,Socialdemokratiet,1.0,1.0,342,0.0,Zero
+20381,Moderaterne,Socialdemokratiet,0.9981851179673321,0.9981851179673321,551,0.0,Zero
+20379,Moderaterne,Socialdemokratiet,0.9940476190476191,0.9940476190476191,168,0.0,Zero
+20371,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,831,0.0,Zero
+20368,Socialdemokratiet,Moderaterne,1.0,1.0,804,0.0,Zero
+20367,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,896,0.0,Zero
+20366,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,854,0.0,Zero
+20365,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,689,0.0,Zero
+20364,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,975,0.0,Zero
+20363,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,796,0.0,Zero
+20362,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,747,0.0,Zero
+20361,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,407,0.0,Zero
+19928,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,755,0.0,Zero
+18882,Socialdemokratiet,Moderaterne,1.0,1.0,254,0.0,Zero
+260,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,454,0.0,Zero
+18700,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.998868778280543,0.998868778280543,884,0.0,Zero
+93,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.9986320109439124,0.9986320109439124,731,0.0,Zero
+127,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,889,0.0,Zero
+180,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.9989539748953975,0.9989539748953975,956,0.0,Zero
+118,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,857,0.0,Zero
+120,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,611,0.0,Zero
+125,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.9952095808383233,0.9952095808383233,835,0.0,Zero
+244,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,719,0.0,Zero
+38,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,537,0.0,Zero
+178,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.998046875,0.998046875,512,0.0,Zero
+130,"Venstre, Danmarks Liberale Parti",Moderaterne,1.0,1.0,513,0.0,Zero
+164,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,920,0.0,Zero
+173,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,377,0.0,Zero
+172,Socialdemokratiet,Moderaterne,1.0,1.0,561,0.0,Zero
+168,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,950,0.0,Zero
+134,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,278,0.0,Zero
+139,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,394,0.0,Zero
+152,Socialdemokratiet,Moderaterne,0.9986789960369881,0.9986789960369881,757,0.0,Zero
+154,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,522,0.0,Zero
+181,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,358,0.0,Zero
+80,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,795,0.0,Zero
+57,Moderaterne,Socialdemokratiet,1.0,1.0,309,0.0,Zero
+224,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,842,0.0,Zero
+220,Socialdemokratiet,Moderaterne,1.0,1.0,573,0.0,Zero
+97,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,695,0.0,Zero
+217,"Venstre, Danmarks Liberale Parti",Moderaterne,1.0,1.0,514,0.0,Zero
+49,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,1.0,1.0,865,0.0,Zero
+214,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,680,0.0,Zero
+74,Socialdemokratiet,Moderaterne,1.0,1.0,531,0.0,Zero
+102,"Venstre, Danmarks Liberale Parti",Socialdemokratiet,0.9971671388101983,0.9971671388101983,706,0.0,Zero
+208,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,614,0.0,Zero
+213,Socialdemokratiet,"Venstre, Danmarks Liberale Parti",1.0,1.0,750,0.0,Zero
+20385,Moderaterne,Socialdemokratiet,0.9987980769230769,0.9975961538461539,832,-0.0012019230769230171,Negative
+20389,Moderaterne,Socialdemokratiet,1.0,0.998745294855709,797,-0.0012547051442910462,Negative
+20383,Moderaterne,Socialdemokratiet,1.0,0.9982817869415808,582,-0.0017182130584192379,Negative
+20496,Moderaterne,Socialdemokratiet,1.0,0.997979797979798,495,-0.002020202020202033,Negative
+20377,Moderaterne,Socialdemokratiet,1.0,0.9979231568016614,963,-0.0020768431983385627,Negative
+20380,Moderaterne,Socialdemokratiet,1.0,0.9978494623655914,465,-0.0021505376344086446,Negative
+20378,Moderaterne,Socialdemokratiet,0.9948186528497409,0.9922279792746114,386,-0.002590673575129543,Negative
+20390,Moderaterne,Socialdemokratiet,1.0,0.9961977186311787,263,-0.0038022813688213253,Negative
+20386,Moderaterne,Socialdemokratiet,0.9958592132505176,0.9917184265010351,483,-0.0041407867494824835,Negative
+20396,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.9292035398230089,113,-0.07079646017699115,Negative
+20539,Alternativet,Enhedslisten,1.0,0.9205298013245033,151,-0.07947019867549665,Negative
+99,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,0.9923664122137404,0.8931297709923665,131,-0.09923664122137399,Negative
+15775,Alternativet,Enhedslisten,0.9969135802469136,0.8950617283950617,324,-0.10185185185185186,Negative
+18693,Enhedslisten,Socialistisk Folkeparti,1.0,0.8979591836734694,147,-0.10204081632653061,Negative
+20395,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,0.9930555555555556,0.8888888888888888,144,-0.10416666666666674,Negative
+15784,Det Konservative Folkeparti,Danmarksdemokraterne – Inger Støjberg,1.0,0.8955223880597015,134,-0.10447761194029848,Negative
+20642,Enhedslisten,Alternativet,0.9879032258064516,0.8790322580645161,248,-0.1088709677419355,Negative
+20399,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8867924528301887,159,-0.1132075471698113,Negative
+18278,Socialistisk Folkeparti,Alternativet,0.9901960784313726,0.8725490196078431,102,-0.11764705882352944,Negative
+20381,Alternativet,Enhedslisten,1.0,0.8778625954198473,131,-0.12213740458015265,Negative
+20392,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8768115942028986,138,-0.12318840579710144,Negative
+176,Enhedslisten,Alternativet,0.9962616822429906,0.8728971962616823,535,-0.12336448598130834,Negative
+18694,Enhedslisten,Alternativet,0.9952904238618524,0.8602825745682888,637,-0.13500784929356358,Negative
+9976,Enhedslisten,Socialistisk Folkeparti,0.9969325153374233,0.8604294478527608,652,-0.13650306748466257,Negative
+20391,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8633093525179856,139,-0.13669064748201443,Negative
+17628,Socialistisk Folkeparti,Enhedslisten,0.9968354430379747,0.8591772151898734,632,-0.13765822784810122,Negative
+20376,Danmarksdemokraterne – Inger Støjberg,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8617886178861789,123,-0.1382113821138211,Negative
+15774,Danmarksdemokraterne – Inger Støjberg,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8609271523178808,151,-0.13907284768211925,Negative
+15777,Enhedslisten,Alternativet,0.9903225806451613,0.8451612903225807,310,-0.14516129032258063,Negative
+18707,Socialistisk Folkeparti,Enhedslisten,1.0,0.8544698544698545,481,-0.14553014553014554,Negative
+110,Enhedslisten,Alternativet,0.9852941176470589,0.8382352941176471,340,-0.1470588235294118,Negative
+18721,Dansk Folkeparti,Nye Borgerlige,1.0,0.8527131782945736,258,-0.1472868217054264,Negative
+20370,Alternativet,Enhedslisten,0.9971671388101983,0.8498583569405099,706,-0.14730878186968832,Negative
+16582,Enhedslisten,Alternativet,0.9979838709677419,0.8487903225806451,496,-0.14919354838709675,Negative
+667,Enhedslisten,Alternativet,0.9924717691342535,0.8431618569636136,797,-0.14930991217063994,Negative
+18711,Det Konservative Folkeparti,Uden for folketingsgrupperne - Mike Villa Fonseca,1.0,0.85,140,-0.15000000000000002,Negative
+20962,Socialistisk Folkeparti,Radikale Venstre,1.0,0.8475452196382429,387,-0.15245478036175708,Negative
+16728,Socialistisk Folkeparti,Enhedslisten,1.0,0.8471544715447155,615,-0.15284552845528454,Negative
+20352,Alternativet,Enhedslisten,0.9983739837398374,0.8455284552845529,615,-0.15284552845528454,Negative
+20355,Danmarksdemokraterne – Inger Støjberg,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8465909090909091,176,-0.15340909090909094,Negative
+82,Danmarksdemokraterne – Inger Støjberg,Nye Borgerlige,0.9951923076923077,0.8413461538461539,208,-0.15384615384615385,Negative
+20966,Det Konservative Folkeparti,Uden for folketingsgrupperne - Mike Villa Fonseca,1.0,0.8448275862068966,232,-0.15517241379310343,Negative
+20360,Socialistisk Folkeparti,Radikale Venstre,1.0,0.8444700460829493,868,-0.1555299539170507,Negative
+219,Socialistisk Folkeparti,Radikale Venstre,0.9983416252072969,0.8424543946932007,603,-0.15588723051409614,Negative
+18725,Radikale Venstre,Socialistisk Folkeparti,0.9969465648854962,0.8396946564885496,655,-0.15725190839694658,Negative
+19000,Socialistisk Folkeparti,Radikale Venstre,0.997872340425532,0.8393617021276596,940,-0.15851063829787237,Negative
+17141,Det Konservative Folkeparti,Danmarksdemokraterne – Inger Støjberg,1.0,0.8414023372287145,599,-0.1585976627712855,Negative
+20411,Enhedslisten,Alternativet,0.9704142011834319,0.8106508875739645,169,-0.15976331360946738,Negative
+18,Dansk Folkeparti,Borgernes Parti – Lars Boje Mathiesen,0.9926470588235294,0.8308823529411765,136,-0.16176470588235292,Negative
+18726,Radikale Venstre,Socialistisk Folkeparti,0.9981378026070763,0.8361266294227188,537,-0.16201117318435754,Negative
+20527,Alternativet,Enhedslisten,1.0,0.8375634517766497,197,-0.1624365482233503,Negative
+191,Radikale Venstre,Socialistisk Folkeparti,0.9976218787158145,0.8347205707491082,841,-0.16290130796670632,Negative
+20359,Socialistisk Folkeparti,Enhedslisten,1.0,0.8370702541106129,669,-0.16292974588938713,Negative
+20358,Socialistisk Folkeparti,Enhedslisten,0.9982046678635548,0.8348294434470377,557,-0.16337522441651708,Negative
+121,Socialistisk Folkeparti,Enhedslisten,0.9903846153846154,0.8269230769230769,312,-0.16346153846153855,Negative
+18706,Socialistisk Folkeparti,Enhedslisten,1.0,0.8365019011406845,526,-0.16349809885931554,Negative
+112,Radikale Venstre,Socialistisk Folkeparti,0.9963547995139733,0.8323207776427703,823,-0.16403402187120297,Negative
+113,Danmarksdemokraterne – Inger Støjberg,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.835,200,-0.16500000000000004,Negative
+20629,Alternativet,Socialistisk Folkeparti,1.0,0.8347826086956521,115,-0.16521739130434787,Negative
+20354,Alternativet,Enhedslisten,1.0,0.8333333333333334,198,-0.16666666666666663,Negative
+20353,Alternativet,Enhedslisten,1.0,0.8330341113105925,557,-0.16696588868940754,Negative
+18729,Radikale Venstre,Socialistisk Folkeparti,0.998805256869773,0.8315412186379928,837,-0.16726403823178015,Negative
+19920,Socialistisk Folkeparti,Radikale Venstre,0.9842105263157894,0.8157894736842105,190,-0.16842105263157892,Negative
+18708,Socialistisk Folkeparti,Radikale Venstre,0.9984825493171472,0.8300455235204856,659,-0.16843702579666164,Negative
+20356,Dansk Folkeparti,Borgernes Parti – Lars Boje Mathiesen,1.0,0.8303571428571429,112,-0.1696428571428571,Negative
+20369,Det Konservative Folkeparti,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8288288288288288,111,-0.1711711711711712,Negative
+20798,Socialistisk Folkeparti,Radikale Venstre,0.9985611510791367,0.8273381294964028,695,-0.17122302158273384,Negative
+20398,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,0.9940119760479041,0.8203592814371258,167,-0.17365269461077837,Negative
+20373,Danmarksdemokraterne – Inger Støjberg,Det Konservative Folkeparti,0.9979550102249489,0.8220858895705522,489,-0.17586912065439675,Negative
+109,Enhedslisten,Alternativet,0.9910112359550561,0.8134831460674158,445,-0.17752808988764035,Negative
+48,Danmarksdemokraterne – Inger Støjberg,Nye Borgerlige,1.0,0.821917808219178,146,-0.17808219178082196,Negative
+18709,Socialistisk Folkeparti,Radikale Venstre,0.9976076555023924,0.8181818181818182,418,-0.17942583732057416,Negative
+20925,Det Konservative Folkeparti,Liberal Alliance,0.9975369458128078,0.8177339901477833,406,-0.17980295566502458,Negative
+1454,Det Konservative Folkeparti,Uden for folketingsgrupperne - Mike Villa Fonseca,0.9908256880733946,0.8103975535168195,327,-0.18042813455657503,Negative
+20400,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8157894736842105,228,-0.1842105263157895,Negative
+119,Danmarksdemokraterne – Inger Støjberg,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8152173913043478,184,-0.18478260869565222,Negative
+15793,Det Konservative Folkeparti,Danmarksdemokraterne – Inger Støjberg,1.0,0.8115671641791045,536,-0.18843283582089554,Negative
+20374,Danmarksdemokraterne – Inger Støjberg,Nye Borgerlige,1.0,0.8110236220472441,254,-0.1889763779527559,Negative
+20820,Liberal Alliance,Det Konservative Folkeparti,1.0,0.8108108108108109,222,-0.18918918918918914,Negative
+34,Danmarksdemokraterne – Inger Støjberg,Uden for folketingsgrupperne - Jeppe Søe,0.9945652173913043,0.8043478260869565,184,-0.19021739130434778,Negative
+162,Danmarksdemokraterne – Inger Støjberg,Nye Borgerlige,0.9963898916967509,0.8050541516245487,277,-0.1913357400722021,Negative
+20372,Danmarksdemokraterne – Inger Støjberg,Nye Borgerlige,0.9961685823754789,0.8045977011494253,261,-0.1915708812260536,Negative
+15763,Dansk Folkeparti,Uden for folketingsgrupperne - Lars Boje Mathiesen,0.993485342019544,0.8013029315960912,307,-0.19218241042345274,Negative
+17629,Danmarksdemokraterne – Inger Støjberg,Det Konservative Folkeparti,0.9941520467836257,0.8011695906432749,171,-0.1929824561403508,Negative
+20375,Danmarksdemokraterne – Inger Støjberg,Dansk Folkeparti,1.0,0.8067632850241546,414,-0.19323671497584538,Negative
+20779,Enhedslisten,Alternativet,0.9842105263157894,0.7894736842105263,190,-0.1947368421052631,Negative
+15779,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.8028169014084507,142,-0.19718309859154926,Negative
+199,Socialistisk Folkeparti,Radikale Venstre,0.9971988795518207,0.7983193277310925,357,-0.19887955182072825,Negative
+20393,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,0.9896907216494846,0.788659793814433,194,-0.2010309278350516,Negative
+1146,Danmarksdemokraterne – Inger Støjberg,Nye Borgerlige,1.0,0.7975708502024291,247,-0.20242914979757087,Negative
+20351,Alternativet,Enhedslisten,1.0,0.7938931297709924,131,-0.20610687022900764,Negative
+20394,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,1.0,0.7891156462585034,147,-0.2108843537414966,Negative
+11702,Det Konservative Folkeparti,Uden for folketingsgrupperne - Jeppe Søe,0.9935897435897436,0.782051282051282,156,-0.21153846153846156,Negative
+20397,Liberal Alliance,Uden for folketingsgrupperne - Jeppe Søe,0.9903846153846154,0.7788461538461539,104,-0.21153846153846156,Negative
+182,Danmarksdemokraterne – Inger Støjberg,Nye Borgerlige,1.0,0.7876106194690266,113,-0.21238938053097345,Negative
+18713,Det Konservative Folkeparti,Danmarksdemokraterne – Inger Støjberg,1.0,0.7852941176470588,340,-0.2147058823529412,Negative
+18723,Liberal Alliance,Det Konservative Folkeparti,1.0,0.7850467289719626,428,-0.2149532710280374,Negative
+20350,Dansk Folkeparti,Borgernes Parti – Lars Boje Mathiesen,0.9901960784313726,0.7745098039215687,102,-0.21568627450980393,Negative
+20357,Det Konservative Folkeparti,Uden for folketingsgrupperne - Mike Villa Fonseca,1.0,0.7749287749287749,351,-0.22507122507122512,Negative
+18712,Det Konservative Folkeparti,Danmarksdemokraterne – Inger Støjberg,0.9968354430379747,0.7689873417721519,316,-0.22784810126582278,Negative
+189,Det Konservative Folkeparti,Danmarksdemokraterne – Inger Støjberg,0.9949152542372881,0.7593220338983051,590,-0.235593220338983,Negative
+238,Dansk Folkeparti,Danmarksdemokraterne – Inger Støjberg,0.9887005649717514,0.7457627118644068,177,-0.24293785310734461,Negative
+21161,Liberal Alliance,Det Konservative Folkeparti,1.0,0.7549019607843137,102,-0.2450980392156863,Negative
+134,Radikale Venstre,Socialistisk Folkeparti,0.9956521739130435,0.7478260869565218,230,-0.24782608695652175,Negative
+252,Dansk Folkeparti,Danmarksdemokraterne – Inger Støjberg,0.9811320754716981,0.7169811320754716,265,-0.26415094339622647,Negative
