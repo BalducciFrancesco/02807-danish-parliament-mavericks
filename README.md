@@ -38,6 +38,8 @@ has **179,225 rows: 197 MPs × 1,063 sessions**.
 ## Repository structure
 
 ```
+run_all.ipynb               runs every step below in order
+requirements.txt            Python packages
 data/
   retrieve.ipynb            download + clean the votes        -> votes.csv
   similarity_matrix.ipynb   MP x MP agreement matrix          -> similarity.npz
@@ -58,22 +60,24 @@ anything.
 
 ## How to run
 
-**Requirements:** Python 3 with `numpy`, `pandas`, `matplotlib`, `scipy`, `scikit-learn`, `networkx`,
-`requests` and `tqdm`, plus Jupyter:
+**Requirements:** Python 3 and Jupyter:
 
 ```
-pip install numpy pandas matplotlib scipy scikit-learn networkx requests tqdm notebook
+pip install -r requirements.txt
 ```
+
+**Run everything:** open `run_all.ipynb` and run all cells. It runs the steps below in order, each from its
+own folder, and shows their outputs.
 
 **Order** (each notebook reads the files written by the previous steps; run each one from its own folder,
 which Jupyter and VS Code do by default):
 
-1. `data/retrieve.ipynb` (uses the cached files in `data/raw/`; only calls the API if they are missing)
-2. `data/similarity_matrix.ipynb`
-3. `clustering/louvain.ipynb`, `clustering/dbscan.ipynb`, `clustering/irt.ipynb` (any order)
-4. `exploratory/maverick_detection.ipynb`
-5. `python evaluation/build_labels.py` (from the repository root)
-6. `evaluation/evaluation.ipynb`
+1. `data/retrieve.ipynb` (uses the cached files in `data/raw/`; only calls the API if they are missing).
+   It ends by running `data/similarity_matrix.ipynb`.
+2. `clustering/louvain.ipynb`, `clustering/dbscan.ipynb`, `clustering/irt.ipynb` (any order)
+3. `exploratory/maverick_detection.ipynb`
+4. `python evaluation/build_labels.py` (from the repository root)
+5. `evaluation/evaluation.ipynb`
 
 A few cells fetch MP names from the API for nicer tables, so an internet connection is useful but not
 needed for the results themselves.
